@@ -1,6 +1,6 @@
 # Student Score Prediction Project
 
-A machine learning project that predicts student final exam scores based on study habits (hours studied and ate percentage) using Linear Regression.
+A machine learning project that predicts student final exam scores based on study habit (hours studied and ate percentage) using Linear Regression.
 
 ## 🎯 Project Overview
 
